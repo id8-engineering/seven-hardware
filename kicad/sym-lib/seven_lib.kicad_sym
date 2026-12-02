@@ -2182,9 +2182,10 @@
 			)
 		)
 		(property "Value" "JST_SH_BM03B-SRSS-TB_1x03"
-			(at 0 -5.08 0)
+			(at 0 -14.986 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2192,7 +2193,7 @@
 			)
 		)
 		(property "Footprint" "seven-lib:JST_SH_BM03B-SRSS-TB_1x03-1MP_P1.00mm_Vertical"
-			(at 0 -7.62 0)
+			(at 0 -17.526 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2203,7 +2204,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-31/DSA-607747.pdf"
-			(at 0 -10.16 0)
+			(at 0 -20.066 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2214,7 +2215,7 @@
 			)
 		)
 		(property "Description" "JST SH series 3-pin 1.00 mm pitch vertical SMT connector"
-			(at 0 -12.7 0)
+			(at 0 -22.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2227,7 +2228,7 @@
 		(symbol "JST_SH_BM03B-SRSS-TB_1x03_0_1"
 			(rectangle
 				(start -2.54 3.81)
-				(end 2.54 -3.81)
+				(end 7.62 -7.62)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -2285,6 +2286,24 @@
 					)
 				)
 				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -11.43 90)
+				(length 3.81)
+				(name "MP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "MP"
 					(effects
 						(font
 							(size 1.27 1.27)

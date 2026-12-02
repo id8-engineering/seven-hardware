@@ -885,7 +885,7 @@
         "uuid": "8e3cc843-5797-49f3-8b3a-1c11450ccd1e"
       }
     ],
-    "used_designators": "#FLG5,#PWR2,#PWR29,#PWR48,#PWR53-57,C22-23,C36,D4,J1,JP1-4,Q2,R19-20,U2,VDD_GNSS1",
+    "used_designators": "#FLG5,#PWR2,#PWR29,#PWR48,#PWR53-57,C22-23,C36,D4,J1,JP1-4,Q2,R9,R19-20,U2,VDD_GNSS1",
     "variants": []
   },
   "sheets": [

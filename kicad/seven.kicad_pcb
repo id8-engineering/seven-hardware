@@ -25216,6 +25216,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "v0.3.1"
+		(at 159.9 68.4 0)
+		(layer "F.SilkS")
+		(uuid "ccb51f5f-9f89-4d4e-87c2-f3fd891ce28d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text_box "FORMULA used for rf impedance:\nhttps://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-impedance\nVALUES:\nTrace type: Microstrip (L1 over L2 GND)\nTarget impedance (Z₀): 50 Ω\nTrace width (W): 0.40 mm\nHeight (h): 0.21 mm (L1 to L2)\nCopper thickness (t): 0.035 mm (1 oz)\nDielectric constant (εr): 4.3\nBoard type: 4-layer (L1 signal, L2 GND, L3 PWR, L4 signal)"
 		(start 13.2 12.95)
 		(end 142.8 54.05)
